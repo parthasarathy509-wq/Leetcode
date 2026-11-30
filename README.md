@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0853-car-fleet) |
 | [0930-binary-subarrays-with-sum](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/parthasarathy509-wq/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0930-binary-subarrays-with-sum](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/parthasarathy509-wq/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Two Pointers
 |  |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/parthasarathy509-wq/Leetcode/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/parthasarathy509-wq/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
