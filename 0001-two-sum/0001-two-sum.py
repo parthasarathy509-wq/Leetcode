@@ -1,9 +1,10 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        a={}
+        di={}
         for i,n in enumerate(nums):
             miss=target-n
-            if miss in a:
-                return [a[miss],i]
-            a[n]=i
+            if n in di:
+                return [di[n],i]
+            di[miss]=i
+
         
