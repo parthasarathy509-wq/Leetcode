@@ -9,3 +9,4 @@ class Solution:
             ans += total
             last[c] = i
         return ans
+        # bullshit 1
